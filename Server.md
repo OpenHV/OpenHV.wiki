@@ -1,0 +1,32 @@
+## Dedicated Server
+OpenHV has a separate dedicated server which:
+
+* is a console program (i.e. does not use a GUI).
+* sets the first client that joins as admin
+* spawns a new instance once a game has finished.
+
+### Setup
+On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenHV/OpenHV/blob/master/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenHV/OpenHV/blob/master/launch-dedicated.cmd) script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters.
+
+### AppImage
+
+A dedicated server instance can be started by running the AppImage with the `--server` argument. For example:
+```
+./OpenHV-x86_64.AppImage --server Server.Name="My Server" Server.ListenPort=1234 Server.AdvertiseOnline=True
+```
+
+If you want to run a server from a container that does not include `libfuse` then you can execute the AppImage with the `--appimage-extract` command to extract the filesystem contents into a `squashfs-root` directory.  You may then launch the `AppRun` script with the same arguments as above.
+
+### Options
+You can:
+
+* use `Server.EnableSingleplayer=true` to allow people to play just by themselves against bots on your server.
+* Specify a password for your server with `Server.Password=PASSWORD`
+* Create a blacklist containing IP addresses which are forbidden to join the server by using `Server.Ban=IP1,IP2,IP3,...,IPn`
+
+### Message of the Day
+You can add a message that is displayed when players join your server.
+Create the file `motd.txt` in the OpenRA Support Directory:
+* Windows: `%APPDATA%\OpenRA\motd.txt`
+* Mac OS X: `~/Library/Application Support/OpenRA/motd.txt`
+* Linux `~/.config/openra/motd.txt`
