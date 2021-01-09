@@ -1,6 +1,6 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210109 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210109 of OpenHV using the OpenRA engine.
 
-All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
+All settings can be changed by starting the game via a command-line parameter like `Game.Mod=hv`.
 
 ## Location
 * Windows: `%APPDATA%\OpenRA\settings.yaml`
@@ -11,7 +11,7 @@ Older releases (before playtest-20190825) used different locations, which newer 
 * Windows: `%USERPROFILE%\Documents\OpenRA\settings.yaml`
 * Linux `~/.openra/settings.yaml`
 
-If you create the folder `Support` relative to the OpenRA main directory, everything including settings gets stored there to aid portable installations.
+If you create the folder `Support` relative to the OpenHV main directory, everything including settings gets stored there to aid portable installations.
 
 ## Debug
 ### PerfText
@@ -19,7 +19,7 @@ Display average FPS and tick/render times
 
 **Default Value:** False
 
-```yaml
+```salt
 Debug: 
 	PerfText: False
 ```
@@ -28,7 +28,7 @@ Display a graph with various profiling traces
 
 **Default Value:** False
 
-```yaml
+```salt
 Debug: 
 	PerfGraph: False
 ```
@@ -37,7 +37,7 @@ Numer of samples to average over when calculating tick and render times.
 
 **Default Value:** 25
 
-```yaml
+```salt
 Debug: 
 	Samples: 25
 ```
@@ -46,7 +46,7 @@ Check whether a newer version is available online.
 
 **Default Value:** True
 
-```yaml
+```salt
 Debug: 
 	CheckVersion: True
 ```
@@ -55,7 +55,7 @@ Allow the collection of anonymous data such as Operating System, .NET runtime, O
 
 **Default Value:** True
 
-```yaml
+```salt
 Debug: 
 	SendSystemInformation: True
 ```
@@ -64,25 +64,25 @@ Version of sysinfo that the player last opted in or out of.
 
 **Default Value:** 0
 
-```yaml
+```salt
 Debug: 
 	SystemInformationVersionPrompt: 0
 ```
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 52d46939-4be2-4fed-b5fe-06bf940b237e
+**Default Value:** 822930ab-24de-43b1-bdf4-6cca29601929
 
-```yaml
+```salt
 Debug: 
-	UUID: 52d46939-4be2-4fed-b5fe-06bf940b237e
+	UUID: 822930ab-24de-43b1-bdf4-6cca29601929
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
 
 **Default Value:** False
 
-```yaml
+```salt
 Debug: 
 	DisplayDeveloperSettings: False
 ```
@@ -91,7 +91,7 @@ Display bot debug messages in the game chat.
 
 **Default Value:** False
 
-```yaml
+```salt
 Debug: 
 	BotDebug: False
 ```
@@ -100,7 +100,7 @@ Display Lua debug messages in the game chat.
 
 **Default Value:** False
 
-```yaml
+```salt
 Debug: 
 	LuaDebug: False
 ```
@@ -109,7 +109,7 @@ Enable the chat field during replays to allow use of console commands.
 
 **Default Value:** False
 
-```yaml
+```salt
 Debug: 
 	EnableDebugCommandsInReplays: False
 ```
@@ -118,7 +118,7 @@ Amount of time required for triggering perf.log output.
 
 **Default Value:** 1
 
-```yaml
+```salt
 Debug: 
 	LongTickThresholdMs: 1
 ```
@@ -127,7 +127,7 @@ Throw an exception if the world sync hash changes while evaluating user input.
 
 **Default Value:** False
 
-```yaml
+```salt
 Debug: 
 	SyncCheckUnsyncedCode: False
 ```
@@ -136,7 +136,7 @@ Throw an exception if the world sync hash changes while evaluating BotModules.
 
 **Default Value:** False
 
-```yaml
+```salt
 Debug: 
 	SyncCheckBotModuleCode: False
 ```
@@ -146,7 +146,7 @@ Filename of the authentication profile to use.
 
 **Default Value:** player.oraid
 
-```yaml
+```salt
 Game: 
 	AuthProfile: player.oraid
 ```
@@ -155,7 +155,7 @@ Version of introduction prompt that the player last viewed.
 
 **Default Value:** 0
 
-```yaml
+```salt
 Game: 
 	IntroductionPromptVersion: 0
 ```
@@ -165,7 +165,7 @@ This can be set to Windowed, Fullscreen or PseudoFullscreen.
 
 **Default Value:** PseudoFullscreen
 
-```yaml
+```salt
 Graphics: 
 	Mode: PseudoFullscreen
 ```
@@ -174,7 +174,7 @@ Enable VSync.
 
 **Default Value:** True
 
-```yaml
+```salt
 Graphics: 
 	VSync: True
 ```
@@ -183,7 +183,7 @@ Screen resolution in fullscreen mode.
 
 **Default Value:** 0,0
 
-```yaml
+```salt
 Graphics: 
 	FullscreenSize: 0,0
 ```
@@ -192,7 +192,7 @@ Screen resolution in windowed mode.
 
 **Default Value:** 1024,768
 
-```yaml
+```salt
 Graphics: 
 	WindowedSize: 1024,768
 ```
@@ -201,7 +201,7 @@ Add a frame rate limiter.
 
 **Default Value:** False
 
-```yaml
+```salt
 Graphics: 
 	CapFramerate: False
 ```
@@ -210,7 +210,7 @@ At which frames per second to cap the framerate.
 
 **Default Value:** 60
 
-```yaml
+```salt
 Graphics: 
 	MaxFramerate: 60
 ```
@@ -219,7 +219,7 @@ Disable separate OpenGL render thread on Windows operating systems.
 
 **Default Value:** True
 
-```yaml
+```salt
 Graphics: 
 	DisableWindowsRenderThread: True
 ```
@@ -228,7 +228,7 @@ Disable the OpenGL debug message callback feature.
 
 **Default Value:** False
 
-```yaml
+```salt
 Graphics: 
 	DisableGLDebugMessageCallback: False
 ```
@@ -237,7 +237,7 @@ Disable operating-system provided cursor rendering.
 
 **Default Value:** False
 
-```yaml
+```salt
 Graphics: 
 	DisableHardwareCursors: False
 ```
@@ -246,7 +246,7 @@ Disable legacy OpenGL 2.1 support.
 
 **Default Value:** True
 
-```yaml
+```salt
 Graphics: 
 	DisableLegacyGL: True
 ```
@@ -255,7 +255,7 @@ Display index to use in a multi-monitor fullscreen setup.
 
 **Default Value:** 0
 
-```yaml
+```salt
 Graphics: 
 	VideoDisplay: 0
 ```
@@ -272,7 +272,7 @@ Automatic: Use the first supported profile.
 
 **Default Value:** Automatic
 
-```yaml
+```salt
 Graphics: 
 	GLProfile: Automatic
 ```
@@ -282,7 +282,7 @@ Sets the player nickname.
 
 **Default Value:** Commander
 
-```yaml
+```salt
 Player: 
 	Name: Commander
 ```
@@ -292,7 +292,7 @@ Sets the server name.
 
 **Default Value:** OpenRA Game
 
-```yaml
+```salt
 Server: 
 	Name: OpenRA Game
 ```
@@ -301,7 +301,7 @@ Sets the internal port.
 
 **Default Value:** 1234
 
-```yaml
+```salt
 Server: 
 	ListenPort: 1234
 ```
@@ -310,7 +310,7 @@ Reports the game to the master server list.
 
 **Default Value:** True
 
-```yaml
+```salt
 Server: 
 	AdvertiseOnline: True
 ```
@@ -319,7 +319,7 @@ Locks the game with a password.
 
 **Default Value:** 
 
-```yaml
+```salt
 Server: 
 	Password: 
 ```
@@ -328,7 +328,7 @@ Allow users to enable NAT discovery for external IP detection and automatic port
 
 **Default Value:** False
 
-```yaml
+```salt
 Server: 
 	DiscoverNatDevices: False
 ```
@@ -337,7 +337,7 @@ Time in milliseconds to search for UPnP enabled NAT devices.
 
 **Default Value:** 5000
 
-```yaml
+```salt
 Server: 
 	NatDiscoveryTimeout: 5000
 ```
@@ -354,7 +354,7 @@ For dedicated servers only, allow anonymous clients to join.
 
 **Default Value:** False
 
-```yaml
+```salt
 Server: 
 	RequireAuthentication: False
 ```
@@ -371,7 +371,7 @@ For dedicated servers only, controls whether a game can be started with just one
 
 **Default Value:** False
 
-```yaml
+```salt
 Server: 
 	EnableSingleplayer: False
 ```
@@ -380,7 +380,7 @@ Query map information from the Resource Center if they are not available locally
 
 **Default Value:** True
 
-```yaml
+```salt
 Server: 
 	QueryMapRepository: True
 ```
@@ -389,7 +389,7 @@ Enable client-side report generation to help debug desync errors.
 
 **Default Value:** False
 
-```yaml
+```salt
 Server: 
 	EnableSyncReports: False
 ```
@@ -398,7 +398,7 @@ Sets the timestamp format. Defaults to the ISO 8601 standard.
 
 **Default Value:** yyyy-MM-ddTHH:mm:ss
 
-```yaml
+```salt
 Server: 
 	TimestampFormat: yyyy-MM-ddTHH:mm:ss
 ```
@@ -407,7 +407,7 @@ Allow clients to see anonymised IPs for other clients.
 
 **Default Value:** True
 
-```yaml
+```salt
 Server: 
 	ShareAnonymizedIPs: True
 ```
@@ -416,7 +416,7 @@ Allow clients to see the country of other clients.
 
 **Default Value:** True
 
-```yaml
+```salt
 Server: 
 	EnableGeoIP: True
 ```
@@ -425,7 +425,7 @@ For dedicated servers only, save replays for all games played.
 
 **Default Value:** False
 
-```yaml
+```salt
 Server: 
 	RecordReplays: False
 ```
