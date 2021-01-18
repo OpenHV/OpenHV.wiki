@@ -6,3 +6,4 @@ Welcome to the OpenHV wiki!
 * [Portable Games for Linux](https://portablelinuxgames.org/game/OpenHV)
 * [Chocolatey](https://chocolatey.org/packages/openhv/)
 * [Lutris](https://lutris.net/games/openhv/)
+* [AlternativeTo](https://alternativeto.net/software/openhv/)
