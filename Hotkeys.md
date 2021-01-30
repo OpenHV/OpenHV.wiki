@@ -84,11 +84,9 @@ _with units selected_
 | Infantry tab |  <kbd>T</kbd> |
 | Vehicle tab |  <kbd>Y</kbd> |
 | Aircraft tab |  <kbd>U</kbd> |
-| Naval tab (RA only) | <kbd>I</kbd> |
+| Naval tab | <kbd>I</kbd> |
 | Sidebar slot 1 - 12 |  <kbd>F1</kbd> - <kbd>F12</kbd> |
 | Sidebar slot 13 - 24 |  <kbd>Ctrl</kbd> + <kbd>F1</kbd> - <kbd>F12</kbd> |
-| Next production tab (D2K only) | <kbd>Page down</kbd> |
-| Previous production tab (D2K only) | <kbd>Page up</kbd> |
 | Queue 5 units | <kbd>Shift</kbd> + left-click icon |
 | Cancel 5 units | <kbd>Shift</kbd> + right-click icon |
 | Cancel all units of type | <kbd>ctrl</kbd> + middle-mousebutton-click icon |
