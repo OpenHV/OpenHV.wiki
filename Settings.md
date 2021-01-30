@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** f9131ca4-aacf-4f9a-9ecf-12cfcc56e983
+**Default Value:** 7accb901-10b7-425a-97ce-18c4c335da7b
 
 ```salt
 Debug: 
-	UUID: f9131ca4-aacf-4f9a-9ecf-12cfcc56e983
+	UUID: 7accb901-10b7-425a-97ce-18c4c335da7b
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
