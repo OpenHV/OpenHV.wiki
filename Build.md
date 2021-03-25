@@ -11,7 +11,7 @@ Compiling OpenHV requires the following dependencies:
 
 To compile OpenHV, open the `OpenHV.sln` solution in the main folder, build it from the command-line with MSBuild or use the Makefile analogue command `make all` scripted in PowerShell syntax.
 
-Run the game with `launch-game.cmd`. It can be handed arguments that specify the exact mod one wishes to run, for example, run `launch-game.cmd Game.Mod=ra` to launch Red Alert, `launch-game.cmd Game.Mod=cnc` to start Tiberian dawn or `launch-game.cmd Game.Mod=d2k` to launch Dune 2000.
+Run the game with `launch-game.cmd`.
 
 Linux
 =====
