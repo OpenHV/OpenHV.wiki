@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210321 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210401 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** fad0e1fc-17e7-4fc6-b096-2539ae38fb71
+**Default Value:** 53270f03-aaf5-40dd-8875-e4b8a030f9d4
 
 ```yaml
 Debug: 
-	UUID: fad0e1fc-17e7-4fc6-b096-2539ae38fb71
+	UUID: 53270f03-aaf5-40dd-8875-e4b8a030f9d4
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -112,6 +112,15 @@ Enable the chat field during replays to allow use of console commands.
 ```yaml
 Debug: 
 	EnableDebugCommandsInReplays: False
+```
+### EnableSimulationPerfLogging
+Enable perf.log output for traits, activities and effects.
+
+**Default Value:** False
+
+```yaml
+Debug: 
+	EnableSimulationPerfLogging: False
 ```
 ### LongTickThresholdMs
 Amount of time required for triggering perf.log output.
@@ -324,7 +333,7 @@ Server:
 	Password: 
 ```
 ### DiscoverNatDevices
-Allow users to enable NAT discovery for external IP detection and automatic port forwarding.
+Allow users to search UPnP/NAT-PMP enabled devices for automatic port forwarding.
 
 **Default Value:** False
 
@@ -332,14 +341,14 @@ Allow users to enable NAT discovery for external IP detection and automatic port
 Server: 
 	DiscoverNatDevices: False
 ```
-### NatDiscoveryTimeout
-Time in milliseconds to search for UPnP enabled NAT devices.
+### NatPortMappingLifetime
+Time in seconds for UPnP/NAT-PMP mappings to last.
 
-**Default Value:** 5000
+**Default Value:** 36000
 
 ```yaml
 Server: 
-	NatDiscoveryTimeout: 5000
+	NatPortMappingLifetime: 36000
 ```
 ### Map
 Starts the game with a default map. Input as hash that can be obtained by the utility.
