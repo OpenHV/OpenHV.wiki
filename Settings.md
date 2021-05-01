@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210401 of OpenHV using the OpenRA engine.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210501 of OpenHV using the OpenRA engine.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=hv`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 53270f03-aaf5-40dd-8875-e4b8a030f9d4
+**Default Value:** b908a168-73d8-4696-ac05-7d125ca8a85b
 
 ```salt
 Debug: 
-	UUID: 53270f03-aaf5-40dd-8875-e4b8a030f9d4
+	UUID: b908a168-73d8-4696-ac05-7d125ca8a85b
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -437,5 +437,14 @@ For dedicated servers only, save replays for all games played.
 ```salt
 Server: 
 	RecordReplays: False
+```
+### EnableLintChecks
+For dedicated servers only, treat maps that fail the lint checks as invalid.
+
+**Default Value:** True
+
+```salt
+Server: 
+	EnableLintChecks: True
 ```
 
