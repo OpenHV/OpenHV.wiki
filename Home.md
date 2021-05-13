@@ -1,4 +1,6 @@
-Welcome to the OpenHV wiki!
+# Welcome to the OpenHV wiki!
+
+Please choose a topic on the right.
 
 ### Links
 * [Open Source Game Clones](https://osgameclones.com/#hard-vacuum-games)
