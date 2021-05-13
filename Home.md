@@ -3,6 +3,7 @@
 Please choose a topic on the right.
 
 ### Links
+* [Community Discord Chat](https://discord.gg/X3VUtPtBTu)
 * [Open Source Game Clones](https://osgameclones.com/#hard-vacuum-games)
 * [LibreGameWiki](https://libregamewiki.org/OpenHV)
 * [Portable Games for Linux](https://portablelinuxgames.org/game/openhv)
