@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210509 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210516 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** dfbef5e1-75d3-43c0-b3f9-6022331a0cdc
+**Default Value:** 789651d6-3046-49aa-ac82-59a7165826dc
 
 ```yaml
 Debug: 
-	UUID: dfbef5e1-75d3-43c0-b3f9-6022331a0cdc
+	UUID: 789651d6-3046-49aa-ac82-59a7165826dc
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -167,6 +167,15 @@ Version of introduction prompt that the player last viewed.
 ```yaml
 Game: 
 	IntroductionPromptVersion: 0
+```
+### EnableDiscordService
+Allow mods to enable the Discord service that can interact with a local Discord client.
+
+**Default Value:** True
+
+```yaml
+Game: 
+	EnableDiscordService: True
 ```
 ## Graphics
 ### Mode
