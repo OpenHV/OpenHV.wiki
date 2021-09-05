@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210517 of OpenHV using the OpenRA engine.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210905 of OpenHV using the OpenRA engine.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=hv`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** a2f150d9-13bb-4b3c-8f82-ba45b40ed4f5
+**Default Value:** 84481a5a-a4a7-4dda-b0b9-f993dc146ffc
 
 ```salt
 Debug: 
-	UUID: a2f150d9-13bb-4b3c-8f82-ba45b40ed4f5
+	UUID: 84481a5a-a4a7-4dda-b0b9-f993dc146ffc
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -231,15 +231,6 @@ At which frames per second to cap the framerate.
 ```salt
 Graphics: 
 	MaxFramerate: 60
-```
-### DisableWindowsRenderThread
-Disable separate OpenGL render thread on Windows operating systems.
-
-**Default Value:** True
-
-```salt
-Graphics: 
-	DisableWindowsRenderThread: True
 ```
 ### DisableGLDebugMessageCallback
 Disable the OpenGL debug message callback feature.
