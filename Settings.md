@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210905 of OpenHV using the OpenRA engine.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210919 of OpenHV using the OpenRA engine.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=hv`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 84481a5a-a4a7-4dda-b0b9-f993dc146ffc
+**Default Value:** 310fbad6-9534-45a3-b211-4246394351e6
 
 ```salt
 Debug: 
-	UUID: 84481a5a-a4a7-4dda-b0b9-f993dc146ffc
+	UUID: 310fbad6-9534-45a3-b211-4246394351e6
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -299,11 +299,11 @@ Player:
 ### Name
 Sets the server name.
 
-**Default Value:** OpenRA Game
+**Default Value:** 
 
 ```salt
 Server: 
-	Name: OpenRA Game
+	Name: 
 ```
 ### ListenPort
 Sets the internal port.
