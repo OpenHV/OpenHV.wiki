@@ -14,11 +14,11 @@ Run the game with `launch-game.cmd`.
 Linux
 =====
 
-.NET 5 or Mono (version 6.4 or later) is required to compile OpenHV. We recommend using .NET 5 when possible, as Mono is incompletely packaged by most Linux distributions (e.g. missing the required proprietary `msbuild` toolchain), and has been deprecated as a standalone project.
+.NET 5 or Mono (version 6.4 or later) is required to compile OpenHV. We recommend using .NET 5 when possible, as Mono is incompletely packaged by most Linux distributions (e.g. missing the `msbuild` toolchain), and has been deprecated as a standalone project.
 
 The [.NET 5 download page](https://dotnet.microsoft.com/download/dotnet/5.0) provides repositories for various package managers and binary releases for several architectures. If you prefer to use Mono, we suggest adding the [upstream repository](https://www.mono-project.com/download/stable/#download-lin) for your distro to obtain the latest version and the `msbuild` toolchain.
 
-To compile OpenHV, run `make` from the command line (or `make RUNTIME=mono` if using Mono). After this one can run the game with `./launch-game.sh`.
+To compile OpenHV, run `make` from the command line (or `make RUNTIME=mono` if using Mono). After this, one can run the game with `./launch-game.sh`.
 
 The default behavior on the x86_64 architecture is to download several pre-compiled native libraries using the Nuget packaging manager. If you prefer to use system libraries, compile instead using `make TARGETPLATFORM=unix-generic`.
 
