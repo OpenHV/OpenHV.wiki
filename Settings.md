@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20210922 of OpenHV using the OpenRA engine.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20211016 of OpenHV using the OpenRA engine.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=hv`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** e40c3583-87ca-4352-83ca-0e9cd176fe26
+**Default Value:** 478fa649-ef12-45ed-8867-0970895f2848
 
 ```salt
 Debug: 
-	UUID: e40c3583-87ca-4352-83ca-0e9cd176fe26
+	UUID: 478fa649-ef12-45ed-8867-0970895f2848
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -446,5 +446,14 @@ For dedicated servers only, treat maps that fail the lint checks as invalid.
 ```salt
 Server: 
 	EnableLintChecks: True
+```
+### JoinChatDelay
+Delay in milliseconds before newly joined players can send chat messages.
+
+**Default Value:** 5000
+
+```salt
+Server: 
+	JoinChatDelay: 5000
 ```
 
