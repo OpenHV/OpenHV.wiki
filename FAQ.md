@@ -55,7 +55,7 @@ No. While there are currently no checks in place for this except comparing versi
 OpenHV uses among others the <kbd>ALT</kbd> key for some hotkeys. This can conflict with system-defined key bindings for several window managers. You can either change the hotkey configuration in the game settings, or change your system settings:
 
 - Gnome: You can use the GnomeTweakTool to modify the default window action key. Open the tool and go to "Windows -> Window Action Key" and set it to "Super" or disable it.
-- Cinnamon: Go to "Windows -> Behavior -> Special key to move and resize windows". After setting that to "Disabled" the <kbd>ALT</kbd> key should work properly in OpenRA.
+- Cinnamon: Go to "Windows -> Behavior -> Special key to move and resize windows". After setting that to "Disabled" the <kbd>ALT</kbd> key should work properly in OpenHV.
 - KDE: Go to "System settings > Window behaviour > Window behaviour (again) > Window actions tab". Set the modifier key to meta to disable window dragging when holding down <kbd>ALT</kbd> while left-clicking.
 - OpenBox: Users reported that this StackOverflow [answer](https://stackoverflow.com/a/29200453) has helped them.
 
