@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20211029 of OpenHV using the OpenRA engine.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20211208 of OpenHV using the OpenRA engine.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=hv`.
 
@@ -33,7 +33,7 @@ Debug:
 	PerfGraph: False
 ```
 ### Samples
-Numer of samples to average over when calculating tick and render times.
+Number of samples to average over when calculating tick and render times.
 
 **Default Value:** 25
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** f069b673-01ae-4573-a3a6-df322d251e41
+**Default Value:** f33d0b8f-e736-4528-bfd9-af96e18dafe3
 
 ```salt
 Debug: 
-	UUID: f069b673-01ae-4573-a3a6-df322d251e41
+	UUID: f33d0b8f-e736-4528-bfd9-af96e18dafe3
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
