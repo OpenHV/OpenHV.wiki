@@ -1,1 +1,1 @@
-[github.com/OpenHV](https://github.com/OpenHV/) - [openhv.itch.io](https://openhv.itch.io) - [openhv.readthedocs.io](https://openhv.readthedocs.io/) - [moddb.com/mods/openhv](https://www.moddb.com/mods/openhv)
+[github.com/OpenHV](https://github.com/OpenHV/) - [moddb.com/mods/openhv](https://www.moddb.com/mods/openhv) - [openhv.itch.io](https://openhv.itch.io) - [chocolatey.org/packages/openhv](https://chocolatey.org/packages/openhv/) - [openhv.readthedocs.io](https://openhv.readthedocs.io/)
