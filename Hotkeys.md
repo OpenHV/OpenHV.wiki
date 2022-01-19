@@ -1,5 +1,3 @@
-# Hotkeys
-
 _Note: Many of these commands can be configured in the Input tab of the settings menu._
 
 ---
