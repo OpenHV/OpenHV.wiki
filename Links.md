@@ -11,3 +11,4 @@
 * [Google Analytics](https://www.seethestats.com/site/openhv.itch.io/openhv)
 * [OpenHub Stats](https://www.openhub.net/p/OpenHV)
 * [AppImage Hub](https://www.appimagehub.com/p/1584247)
+* [freshcode.club](https://freshcode.club/projects/openhv)
