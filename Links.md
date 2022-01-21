@@ -12,3 +12,4 @@
 * [AppImage Hub](https://www.appimagehub.com/p/1584247)
 * [freshcode.club](https://freshcode.club/projects/openhv)
 * [GamingOnLinux](https://www.gamingonlinux.com/itemdb/22196/)
+* [Pro-Linux](https://www.pro-linux.de/cgi-bin/DBApp/check.cgi?ShowApp..21744.100)
