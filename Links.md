@@ -1,6 +1,6 @@
 * [Community Discord Chat](https://discord.gg/X3VUtPtBTu)
 * [Matrix Community](https://matrix.to/#/+openhv:matrix.org) with Discord bridge
-* [Open Source Game Clones](https://osgameclones.com/#hard-vacuum-games)
+* [Open Source Game Clones](https://osgameclones.com/hard-vacuum/)
 * [LibreGameWiki](https://libregamewiki.org/OpenHV)
 * [Portable Games for Linux](https://portablelinuxgames.org/game/openhv)
 * [Chocolatey](https://chocolatey.org/packages/openhv/)
