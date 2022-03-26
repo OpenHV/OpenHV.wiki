@@ -13,3 +13,5 @@
 * [freshcode.club](https://freshcode.club/projects/openhv)
 * [GamingOnLinux](https://www.gamingonlinux.com/itemdb/22196/)
 * [Pro-Linux](https://www.pro-linux.de/cgi-bin/DBApp/check.cgi?ShowApp..21744.100)
+* [Pewn](https://pewn.de/games/2505611-OpenHV/)
+* [The Independent Games Wiki](https://tig.fandom.com/wiki/OpenHV)
