@@ -17,4 +17,4 @@
 * [The Independent Games Wiki](https://tig.fandom.com/wiki/OpenHV)
 * [Discord Me](https://discord.me/openhv)
 * [Nice Doc](https://nicedoc.io/openhv/openhv)
-* [TuxFamily](http://download.tuxfamily.org/sdtraces/BottinHTML/Bottin_K-O_files/OpenHV-15962.html)
+* [Le Bottin des Jeux Linux](http://download.tuxfamily.org/sdtraces/BottinHTML/Bottin_K-O_files/OpenHV-15962.html)
