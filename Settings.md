@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20220807 of OpenHV using the OpenRA engine.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20220918 of OpenHV using the OpenRA engine.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=hv`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 674270e5-ba58-4e6c-8c6c-572d2542b737
+**Default Value:** 1c0f5acf-6a8b-44d0-aee4-76aef98b9fb2
 
 ```miniyaml
 Debug: 
-	UUID: 674270e5-ba58-4e6c-8c6c-572d2542b737
+	UUID: 1c0f5acf-6a8b-44d0-aee4-76aef98b9fb2
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -231,6 +231,15 @@ At which frames per second to cap the framerate.
 ```miniyaml
 Graphics: 
 	MaxFramerate: 60
+```
+### CapFramerateToGameFps
+Set a frame rate limit of 1 render frame per game simulation frame (overrides CapFramerate/MaxFramerate).
+
+**Default Value:** False
+
+```miniyaml
+Graphics: 
+	CapFramerateToGameFps: False
 ```
 ### DisableGLDebugMessageCallback
 Disable the OpenGL debug message callback feature.
@@ -447,13 +456,40 @@ For dedicated servers only, treat maps that fail the lint checks as invalid.
 Server: 
 	EnableLintChecks: True
 ```
-### JoinChatDelay
+### FloodLimitJoinCooldown
 Delay in milliseconds before newly joined players can send chat messages.
 
 **Default Value:** 5000
 
 ```miniyaml
 Server: 
-	JoinChatDelay: 5000
+	FloodLimitJoinCooldown: 5000
+```
+### FloodLimitInterval
+Amount of miliseconds player chat messages are tracked for.
+
+**Default Value:** 5000
+
+```miniyaml
+Server: 
+	FloodLimitInterval: 5000
+```
+### FloodLimitMessageCount
+Amount of chat messages per FloodLimitInterval a players can send before flood is detected.
+
+**Default Value:** 5
+
+```miniyaml
+Server: 
+	FloodLimitMessageCount: 5
+```
+### FloodLimitCooldown
+Delay in milliseconds before players can send chat messages after flood was detected.
+
+**Default Value:** 15000
+
+```miniyaml
+Server: 
+	FloodLimitCooldown: 15000
 ```
 
