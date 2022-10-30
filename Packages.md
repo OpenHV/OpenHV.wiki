@@ -1,0 +1,1 @@
+[![](https://repology.org/badge/vertical-allrepos/openhv.svg)](https://repology.org/metapackage/openhv)
