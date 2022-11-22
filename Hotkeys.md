@@ -83,6 +83,8 @@ _with units selected_
 | Vehicle tab |  <kbd>Y</kbd> |
 | Aircraft tab |  <kbd>U</kbd> |
 | Naval tab | <kbd>I</kbd> |
+| Trade tab |  <kbd>O</kbd> |
+| Rotate Building |  <kbd>V</kbd> |
 | Sidebar slot 1 - 12 |  <kbd>F1</kbd> - <kbd>F12</kbd> |
 | Sidebar slot 13 - 24 |  <kbd>Ctrl</kbd> + <kbd>F1</kbd> - <kbd>F12</kbd> |
 | Queue 5 units | <kbd>Shift</kbd> + left-click icon |
