@@ -17,6 +17,13 @@ A dedicated server instance can be started by running the AppImage with the `--s
 
 If you want to run a server from a container that does not include `libfuse` then you can execute the AppImage with the `--appimage-extract` command to extract the filesystem contents into a `squashfs-root` directory.  You may then launch the `AppRun` script with the same arguments as above.
 
+### Flatpak
+
+Install the game via [Flathub](https://flathub.org/apps/details/io.github.openhv.OpenHV) and run it with a modified command:
+```
+flatpak run --nodevice=dri --command=openhv-server io.github.openhv.OpenHV
+```
+
 ### Options
 You can:
 
