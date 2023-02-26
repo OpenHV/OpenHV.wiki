@@ -1,5 +1,6 @@
 * [Community Discord Chat](https://discord.gg/X3VUtPtBTu)
 * [Matrix Community](https://matrix.to/#/+openhv:matrix.org) with Discord bridge
+* [FreeGameDev IRC](https://freegamedev.net/irc/#openhv) with Matrix bridge and Jabber/XMPP
 * [Open Source Game Clones](https://osgameclones.com/hard-vacuum/)
 * [LibreGameWiki](https://libregamewiki.org/OpenHV)
 * [Portable Games for Linux](https://portablelinuxgames.org/game/openhv)
@@ -17,3 +18,4 @@
 * [Discord Me](https://discord.me/openhv)
 * [Nice Doc](https://nicedoc.io/openhv/openhv)
 * [Le Bottin des Jeux Linux](http://download.tuxfamily.org/sdtraces/BottinHTML/Bottin_K-O_files/OpenHV-15962.html)
+* [FreeGameDev Planet](https://planet.freegamedev.net/?s=OpenHV)
