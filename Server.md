@@ -8,6 +8,14 @@ OpenHV has a separate dedicated server which:
 ### Setup
 On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenHV/OpenHV/blob/master/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenHV/OpenHV/blob/master/launch-dedicated.cmd) script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters.
 
+### Docker
+
+Install the [official docker image](https://github.com/OpenHV/Docker/pkgs/container/docker) and run
+
+```
+docker run -it -p 1234:1234 -e "Name=My Server" ghcr.io/openhv/docker:latest
+```
+
 ### AppImage
 
 A dedicated server instance can be started by running the AppImage with the `--server` argument. For example:
