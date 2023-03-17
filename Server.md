@@ -10,7 +10,7 @@ On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenHV
 
 ### Docker
 
-Install the [official docker image](https://github.com/OpenHV/Docker/pkgs/container/docker) and run
+Install the [official docker image](https://github.com/OpenHV/Server/pkgs/container/server) and run
 
 ```
 docker run -it -p 1234:1234 -e "Name=My Server" ghcr.io/openhv/docker:latest
