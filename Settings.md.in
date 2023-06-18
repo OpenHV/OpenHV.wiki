@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20230416 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20230618 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 982deb10-b9a9-496f-aad7-c797ccd90e5d
+**Default Value:** 29952d71-2478-4a6f-a826-18f7a610223b
 
 ```miniyaml
 Debug: 
-	UUID: 982deb10-b9a9-496f-aad7-c797ccd90e5d
+	UUID: 29952d71-2478-4a6f-a826-18f7a610223b
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -294,6 +294,24 @@ Automatic: Use the first supported profile.
 Graphics: 
 	GLProfile: Automatic
 ```
+## Launch
+These are runtime parameters which can't be defined in `settings.yaml`.
+
+### Connect
+Connect to the following server given as IP:PORT on startup.
+
+### URI
+Connect to the unified resource identifier openra://IP:PORT on startup.
+
+### Replay
+Automatically start playing the given replay file.
+
+### Benchmark
+Dump performance data into cpu.csv and render.csv in the logs folder with the given prefix.
+
+### Map
+Automatically start playing the given map.
+
 ## Player
 ### Name
 Sets the player nickname.
@@ -362,10 +380,8 @@ Server:
 ### Map
 Starts the game with a default map. Input as hash that can be obtained by the utility.
 
-
 ### Ban
 Takes a comma separated list of IP addresses that are not allowed to join.
-
 
 ### RequireAuthentication
 For dedicated servers only, allow anonymous clients to join.
@@ -379,10 +395,8 @@ Server:
 ### ProfileIDWhitelist
 For dedicated servers only, if non-empty, only allow authenticated players with these profile IDs to join.
 
-
 ### ProfileIDBlacklist
 For dedicated servers only, if non-empty, always reject players with these user IDs from joining.
-
 
 ### EnableSingleplayer
 For dedicated servers only, controls whether a game can be started with just one human player in the lobby.
@@ -466,7 +480,7 @@ Server:
 	FloodLimitJoinCooldown: 5000
 ```
 ### FloodLimitInterval
-Amount of miliseconds player chat messages are tracked for.
+Amount of milliseconds player chat messages are tracked for.
 
 **Default Value:** 5000
 
@@ -492,4 +506,3 @@ Delay in milliseconds before players can send chat messages after flood was dete
 Server: 
 	FloodLimitCooldown: 15000
 ```
-
