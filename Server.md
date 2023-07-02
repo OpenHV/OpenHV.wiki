@@ -6,7 +6,7 @@ OpenHV has a separate dedicated server which:
 * spawns a new instance once a game has finished.
 
 ### Setup
-On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenHV/OpenHV/blob/master/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenHV/OpenHV/blob/master/launch-dedicated.cmd) script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters.
+On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenHV/OpenHV/blob/master/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenHV/OpenHV/blob/master/launch-dedicated.cmd) script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via environment variables. Note that it runs in a contionous loop.
 
 ### Docker
 
@@ -47,5 +47,5 @@ You can:
 You can add a message that is displayed when players join your server.
 Create the file `motd.txt` in the OpenRA Support Directory:
 * Windows: `%APPDATA%\OpenRA\motd.txt`
-* Mac OS X: `~/Library/Application Support/OpenRA/motd.txt`
+* macOS X: `~/Library/Application Support/OpenRA/motd.txt`
 * Linux `~/.config/openra/motd.txt`
