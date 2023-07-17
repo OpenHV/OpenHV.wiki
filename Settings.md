@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20230618 of OpenHV using the OpenRA engine.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20230717 of OpenHV using the OpenRA engine.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=hv`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 29952d71-2478-4a6f-a826-18f7a610223b
+**Default Value:** 021fcbb7-7977-4919-bd44-c2c27861df07
 
 ```miniyaml
 Debug: 
-	UUID: 29952d71-2478-4a6f-a826-18f7a610223b
+	UUID: 021fcbb7-7977-4919-bd44-c2c27861df07
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
