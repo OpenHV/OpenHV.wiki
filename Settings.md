@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20230917 of OpenHV using the OpenRA engine.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20231125 of OpenHV using the OpenRA engine.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=hv`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 81d600e6-6e0c-450a-a59c-0d40d1302757
+**Default Value:** 2bfa0980-fae6-43f2-8569-80033bdd14b1
 
 ```miniyaml
 Debug: 
-	UUID: 81d600e6-6e0c-450a-a59c-0d40d1302757
+	UUID: 2bfa0980-fae6-43f2-8569-80033bdd14b1
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -258,15 +258,6 @@ Disable operating-system provided cursor rendering.
 ```miniyaml
 Graphics: 
 	DisableHardwareCursors: False
-```
-### DisableLegacyGL
-Disable legacy OpenGL 2.1 support.
-
-**Default Value:** True
-
-```miniyaml
-Graphics: 
-	DisableLegacyGL: True
 ```
 ### VideoDisplay
 Display index to use in a multi-monitor fullscreen setup.
@@ -470,6 +461,9 @@ For dedicated servers only, treat maps that fail the lint checks as invalid.
 Server: 
 	EnableLintChecks: True
 ```
+### MapPool
+For dedicated servers only, a comma separated list of map uids that are allowed to be used.
+
 ### FloodLimitJoinCooldown
 Delay in milliseconds before newly joined players can send chat messages.
 
@@ -505,4 +499,31 @@ Delay in milliseconds before players can send chat messages after flood was dete
 ```miniyaml
 Server: 
 	FloodLimitCooldown: 15000
+```
+### EnableVoteKick
+Can players vote to kick other players?
+
+**Default Value:** True
+
+```miniyaml
+Server: 
+	EnableVoteKick: True
+```
+### VoteKickTimer
+After how much time in miliseconds should the vote kick fail after idling?
+
+**Default Value:** 30000
+
+```miniyaml
+Server: 
+	VoteKickTimer: 30000
+```
+### VoteKickerCooldown
+If a vote kick was unsuccessful for how long should the player who started the vote not be able to start new votes?
+
+**Default Value:** 120000
+
+```miniyaml
+Server: 
+	VoteKickerCooldown: 120000
 ```
