@@ -7,6 +7,7 @@
 - [Can the server and clients be running different versions?](#can-the-server-and-clients-be-running-different-versions)
 - [Some hotkeys do not work under Linux!](#some-hotkeys-do-not-work-under-linux)
 - [I have seen those graphics before!](#i-have-seen-those-graphics-before)
+- [Is there a color-blind mode?](#is-there-a-color-blind-mode)
 
 ## My game just crashed!
 We're sorry to hear that. Please have a look at the crash logs to collect the basic information we need to help you. Depending on your operating system, this will be in a different location:
@@ -61,3 +62,12 @@ OpenHV uses among others the <kbd>ALT</kbd> key for some hotkeys. This can confl
 
 ## I have seen those graphics before!
 The Hard Vacuum graphics were released under a very permissive license for quite some time. Some Indie game studios have used them in their games as well. They are also featured in game development literature. If at least the art style is familiar, then this may remind you of Tyrian which is from the same artist, Daniel Cook. Go checkout [OpenTyrian](https://github.com/opentyrian/opentyrian) if you haven't already.
+
+## Is there a color-blind mode?
+You can go to `Settings → Display` and enable `Player Relationship Colors` to override player colors. The colors can be customized in `mods/common/metrics.yaml` to a blue vs. red and orange self scheme with
+```MiniYAML
+	PlayerStanceColorAllies: 0000FF
+	PlayerStanceColorEnemies: FF0000
+	PlayerStanceColorNeutrals: FFFFFF
+	PlayerStanceColorSelf: FF8800
+```
