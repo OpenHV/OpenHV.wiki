@@ -81,7 +81,7 @@ World:
 	MapStartingLocations:
 		SeparateTeamSpawnsCheckboxEnabled: true
 	SpawnStartingUnits:
-		StartingUnitsClass: none # possible values: none, light, heavy
+		StartingUnitsClass: none # possible values: none, miner, scout
 	TimeLimitManager:
 		TimeLimitLocked: true
 ```
