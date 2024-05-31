@@ -80,7 +80,7 @@ World:
 		GameSpeed: default # possible values: slowest, slower, default, fast, faster, fastest
 	MapStartingLocations:
 		SeparateTeamSpawnsCheckboxEnabled: true
-	SpawnMapActors:
+	SpawnStartingUnits:
 		StartingUnitsClass: none # possible values: none, light, heavy
 	TimeLimitManager:
 		TimeLimitLocked: true
