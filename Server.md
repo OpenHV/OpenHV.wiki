@@ -49,3 +49,41 @@ Create the file `motd.txt` in the OpenRA Support Directory:
 * Windows: `%APPDATA%\OpenRA\motd.txt`
 * macOS X: `~/Library/Application Support/OpenRA/motd.txt`
 * Linux `~/.config/openra/motd.txt`
+
+### Lobby
+It is possible to lock lobby settings on the server side.
+
+Add the following line to the `Rules` section of the `mod.yaml` file:
+```miniyaml
+	hv|rules/server-overrides.yaml
+```
+
+Now create the `server-overrides.yaml` file in `./mods/hv/rules/`. You can use the following as template for its content:
+```miniyaml
+Player:
+	Shroud:
+		ExploredMapCheckboxEnabled: false
+		FogCheckboxEnabled: true
+	PlayerResources:
+		DefaultCash: 5000
+	DeveloperMode:
+		CheckboxEnabled: false
+
+World:
+	CubeSpawner:
+		CheckboxEnabled: true
+	MapBuildRadius:
+		AllyBuildRadiusCheckboxEnabled: true
+		BuildRadiusCheckboxEnabled: true
+	MapOptions:
+		ShortGameCheckboxEnabled: true
+		GameSpeed: default # possible values: slowest, slower, default, fast, faster, fastest
+	MapStartingLocations:
+		SeparateTeamSpawnsCheckboxEnabled: true
+	SpawnMapActors:
+		StartingUnitsClass: none # possible values: none, light, heavy
+	TimeLimitManager:
+		TimeLimitLocked: true
+```
+
+These [traits](https://openhv.readthedocs.io/en/latest/release/traits/) are also explained in the documentation.
