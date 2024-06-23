@@ -1,0 +1,10 @@
+# Release
+* [Tag and changelog](https://github.com/OpenHV/OpenHV/releases/new)
+* [Run packaging](https://github.com/OpenHV/OpenHV/actions/workflows/packaging.yml)
+* [Deploy itch.io](https://github.com/OpenHV/OpenHV/actions/workflows/itch.yml)
+* [Deploy Chocolatey](https://github.com/OpenHV/OpenHV/actions/workflows/chocolatey.yml)
+* [Update documentation](https://github.com/OpenHV/OpenHV/actions/workflows/documentation.yml)
+* [Update Docker](https://github.com/OpenHV/Server)
+* [Update AUR package](https://aur.archlinux.org/packages/openhv)
+* [Update Flathub](https://github.com/flathub/io.github.openhv.OpenHV)
+* [Announce at ModDB](https://www.moddb.com/mods/openhv/articles/add/#articlesform)
