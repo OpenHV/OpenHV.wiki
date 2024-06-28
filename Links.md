@@ -1,10 +1,13 @@
-* [Community Discord Chat](https://discord.gg/X3VUtPtBTu)
+### Official
+* [Community Discord Chat](https://discord.gg/X3VUtPtBTu) or via [Discord Me](https://discord.me/openhv)
 * [Matrix Community](https://matrix.to/#/+openhv:matrix.org) with Discord bridge
 * [FreeGameDev IRC](https://freegamedev.net/irc/#openhv) with Matrix bridge and Jabber/XMPP
+* [Chocolatey](https://chocolatey.org/packages/openhv/)
+
+### Mentions
 * [Open Source Game Clones](https://osgameclones.com/hard-vacuum/)
 * [LibreGameWiki](https://libregamewiki.org/OpenHV)
 * [Portable Games for Linux](https://portablelinuxgames.org/game/openhv)
-* [Chocolatey](https://chocolatey.org/packages/openhv/)
 * [Lutris](https://lutris.net/games/openhv/)
 * [AlternativeTo](https://alternativeto.net/software/openhv/about/)
 * [Holarse LinuxGaming](https://www.holarse-linuxgaming.de/wiki/openhv)
@@ -14,7 +17,6 @@
 * [GamingOnLinux](https://www.gamingonlinux.com/itemdb/22196/)
 * [Pro-Linux](https://www.pro-linux.de/cgi-bin/DBApp/check.cgi?ShowApp..21744.100)
 * [The Independent Games Wiki](https://tig.fandom.com/wiki/OpenHV)
-* [Discord Me](https://discord.me/openhv)
 * [Nice Doc](https://nicedoc.io/openhv/openhv)
 * [Le Bottin des Jeux Linux](http://download.tuxfamily.org/sdtraces/BottinHTML/Bottin_K-O_files/OpenHV-15962.html)
 * [FreeGameDev Planet](https://planet.freegamedev.net/?s=OpenHV)
