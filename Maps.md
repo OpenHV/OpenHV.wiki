@@ -1,6 +1,6 @@
 OpenHV comes with an easy to understand in game map editor. You can access it from the main menu: `Extras: Map Editor`. With this tool, you can create new or edit maps that already exist.
 
-![Screenshot](https://img.itch.zone/aW1nLzQxOTM0MTAucG5n/original/Fhisck.png)
+![Screenshot](https://www.openhv.net/images/wiki/green-greens-editor.png)
 
 It has a drag and drop interface which should be intuitive.
 You can middle mouse drag to move and use the mouse wheel to zoom in and out.
