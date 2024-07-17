@@ -1,4 +1,4 @@
-# Release
+# Release ![commits since release](https://img.shields.io/github/commits-since/OpenHV/OpenHV/latest?include_prereleases)
 * [Tag and changelog](https://github.com/OpenHV/OpenHV/releases/new)
 * [Run packaging](https://github.com/OpenHV/OpenHV/actions/workflows/packaging.yml)
 * [Deploy itch.io](https://github.com/OpenHV/OpenHV/actions/workflows/itch.yml)
