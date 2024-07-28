@@ -17,7 +17,6 @@
 * [GamingOnLinux](https://www.gamingonlinux.com/itemdb/22196/)
 * [Pro-Linux](https://www.pro-linux.de/cgi-bin/DBApp/check.cgi?ShowApp..21744.100)
 * [The Independent Games Wiki](https://tig.fandom.com/wiki/OpenHV)
-* [Nice Doc](https://nicedoc.io/openhv/openhv)
-* [Le Bottin des Jeux Linux](http://download.tuxfamily.org/sdtraces/BottinHTML/Bottin_K-O_files/OpenHV-15962.html)
+* [Le Bottin des Jeux Linux](https://download.tuxfamily.org/sdtraces/BottinHTML/Bottin_K-O_files/OpenHV-15962.html)
 * [FreeGameDev Planet](https://planet.freegamedev.net/?s=OpenHV)
 * [GameForge](https://gameforge.com/en-US/gmag/openhv/)
