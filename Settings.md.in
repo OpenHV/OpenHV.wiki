@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20240401 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20240803 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 8a0c184a-6ccd-4d7b-9090-91924a1df303
+**Default Value:** f30d436b-67f3-40a5-a342-f549632f21ea
 
 ```miniyaml
 Debug: 
-	UUID: 8a0c184a-6ccd-4d7b-9090-91924a1df303
+	UUID: f30d436b-67f3-40a5-a342-f549632f21ea
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
