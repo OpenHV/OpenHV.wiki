@@ -10,18 +10,16 @@ On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenHV
 
 ### Docker
 
-Install the [official docker image](https://github.com/OpenHV/Server/pkgs/container/server) and run
+Install the [official docker image](https://hub.docker.com/r/openhv/server) and run
 
+```sh
+docker run -it -p 1234:1234 openhv:latest "Server.Name=My Server"
 ```
-docker run -it -p 1234:1234 -e "Name=My Server" ghcr.io/openhv/docker:latest
-```
-
-There is also a [community maintained docker server](https://codeberg.org/nyaaprojects/openhv), which relies on Mono for use on legacy systems.
 
 ### AppImage
 
 A dedicated server instance can be started by running the AppImage with the `--server` argument. For example:
-```
+```sh
 ./OpenHV-*-x86_64.AppImage --server Server.Name="My Server" Server.ListenPort=1234 Server.AdvertiseOnline=True
 ```
 
