@@ -1,6 +1,6 @@
 # Release ![commits since release](https://img.shields.io/github/commits-since/OpenHV/OpenHV/latest?include_prereleases)
-* [Tag and changelog](https://github.com/OpenHV/OpenHV/releases/new)
-* [Run packaging](https://github.com/OpenHV/OpenHV/actions/workflows/packaging.yml)
+* [Tag and changelog](https://github.com/OpenHV/OpenHV/releases/new) → [Runs packaging](https://github.com/OpenHV/OpenHV/actions/workflows/packaging.yml)
+* [Update wiki](https://github.com/OpenHV/OpenHV/actions/workflows/documentation.yml)
 * [Deploy itch.io](https://github.com/OpenHV/itch.io/actions/workflows/itch.yml)
 * [Deploy Chocolatey](https://github.com/OpenHV/Chocolatey/actions/workflows/chocolatey.yml)
 * [Update documentation](https://github.com/OpenHV/docs/actions/workflows/documentation.yml)
