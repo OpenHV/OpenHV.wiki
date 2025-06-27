@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20250413 of OpenHV using the OpenRA engine.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20250627 of OpenHV using the OpenRA engine.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=hv`.
 
@@ -7,9 +7,6 @@ All settings can be changed by starting the game via a command-line parameter li
 * Mac OS X: `~/Library/Application Support/OpenRA/settings.yaml`
 * Linux `~/.config/openra/settings.yaml`
 
-Older releases (before playtest-20190825) used different locations, which newer versions may continue to use in some circumstances:
-* Windows: `%USERPROFILE%\Documents\OpenRA\settings.yaml`
-* Linux `~/.openra/settings.yaml`
 
 If you create the folder `Support` relative to the OpenHV main directory, everything including settings gets stored there to aid portable installations.
 
@@ -71,11 +68,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** f331283c-c762-4bb0-948f-1b0f62f6e513
+**Default Value:** 4336daa7-065f-4d52-8c38-e4b420802e99
 
 ```miniyaml
 Debug: 
-	UUID: f331283c-c762-4bb0-948f-1b0f62f6e513
+	UUID: 4336daa7-065f-4d52-8c38-e4b420802e99
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
