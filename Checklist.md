@@ -8,3 +8,4 @@
 * [Update AUR package](https://aur.archlinux.org/packages/openhv)
 * [Update Flathub](https://github.com/flathub/io.github.openhv.OpenHV)
 * [Announce at ModDB](https://www.moddb.com/mods/openhv/articles/add/#articlesform)
+* [Update maps on Resource Center](https://resource.openra.net/upload/map/)
