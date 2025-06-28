@@ -7,5 +7,6 @@
 * [Update Docker](https://github.com/OpenHV/Server)
 * [Update AUR package](https://aur.archlinux.org/packages/openhv)
 * [Update Flathub](https://github.com/flathub/io.github.openhv.OpenHV)
+* [Update Snap](https://github.com/OpenHV/snap)
 * [Announce at ModDB](https://www.moddb.com/mods/openhv/articles/add/#articlesform)
 * [Update maps on Resource Center](https://resource.openra.net/upload/map/)
