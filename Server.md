@@ -10,10 +10,10 @@ On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenHV
 
 ### Docker
 
-Install the [official docker image](https://hub.docker.com/r/openhv/server) and run
+Install the [official docker image](https://hub.docker.com/r/openhv/server) and execute
 
 ```sh
-docker run -it -p 1234:1234 openhv:latest "Server.Name=My Server"
+docker run -it -p 1234:1234 docker.io/openhv/server:latest "Server.Name=My Server"
 ```
 
 ### AppImage
