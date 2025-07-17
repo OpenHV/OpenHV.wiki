@@ -35,7 +35,7 @@ It contains the built executable for OpenRA and the Hard Vacuum mod inside the `
 
     4.1. The executable chosen is the absolute path for the ```engine\bin\OpenRA.exe``` file obtained after finishing the [setup](#project-setup).
 
-    4.2. The command line arguments to pass to the executable is the following:
+    4.2. The command line arguments to pass to the executable are the following:
 
     ```Game.Mod=hv Engine.EngineDir=".." Engine.ModSearchPaths="../../mods"```
 
