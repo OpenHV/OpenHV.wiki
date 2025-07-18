@@ -54,11 +54,13 @@ It contains the built executable for OpenRA and the Hard Vacuum mod inside the `
 
 # Debugging
 
-1. Select the ```OpenRA-HV``` profile.
+1. Select the ```Debug``` configuration as the active build configuration.
 
-2. Start debugging (Green ▸ button or F5), or start without debugging (Green ▹ button or Ctrl + F5)
+2. Select the ```OpenRA-HV``` profile.
 
-3. If Hot Reload is enabled: Make changes to the code and save the file when no errors are present.
+3. Start debugging (Green ▸ button or F5), or start without debugging (Green ▹ button or Ctrl + F5)
+
+4. If Hot Reload is enabled: Make changes to the code and save the file when no errors are present.
 
     Warning: Sometimes you might need to restart a game session, as the game's cache can interfere with Hot Reload functionality.
 
@@ -84,9 +86,11 @@ It contains the built executable for OpenRA and the Hard Vacuum mod inside the `
 
     - Commonly selected tools are ```CPU Usage``` and ```GPU Usage```
 
-6. Press the ```Start``` button and play the game using the features you want to profile.
+6. Select the ```Release``` configuration as the active build configuration.
 
-7. Exit the game and analyse the profiled session that was just recorded.
+7. Press the ```Start``` button and play the game using the features you want to profile.
+
+8. Exit the game and analyse the profiled session that was just recorded.
 
 # Pull Requests
 
