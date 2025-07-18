@@ -33,13 +33,13 @@ It contains the built executable for OpenRA and the Hard Vacuum mod inside the `
 
 4. Create a new ```executable``` launch profile. You can rename it to anything you want. It is named ```OpenRA-HV``` for reference in this document.
 
-    4.1. The executable chosen is the absolute path for the ```engine\bin\OpenRA.exe``` file obtained after finishing the [setup](#project-setup).
+    4.1. The executable chosen is the absolute path to the ```engine\bin\OpenRA.exe``` file obtained after finishing the [setup](#project-setup).
 
     4.2. The command line arguments to pass to the executable are the following:
 
     ```Game.Mod=hv Engine.EngineDir=".." Engine.ModSearchPaths="../../mods"```
 
-    4.3. The working directory is the absolute path for the ```engine\bin\``` folder containing the executable from step 4.1.
+    4.3. The working directory is the absolute path to the ```engine\bin\``` folder containing the executable from step 4.1.
 
 5. (Optional) Enable Hot Reload and apply after saving a file.
 
@@ -61,6 +61,32 @@ It contains the built executable for OpenRA and the Hard Vacuum mod inside the `
 3. If Hot Reload is enabled: Make changes to the code and save the file when no errors are present.
 
     Warning: Sometimes you might need to restart a game session, as the game's cache can interfere with Hot Reload functionality.
+
+# Profiling
+
+1. Open the ```Performance Profiler``` (Alt + F2) under the ```Debug``` menu.
+
+2. Change the target to ```Executable```.
+
+3. Utilize the same values as the ```OpenRA-HV``` profile:
+
+    3.1. The executable chosen is the absolute path to the ```engine\bin\OpenRA.exe``` file.
+
+    3.2. The command line arguments to pass to the executable are the following:
+
+    ```Game.Mod=hv Engine.EngineDir=".." Engine.ModSearchPaths="../../mods"```
+
+    3.3. The working directory is the absolute path to the ```engine\bin\``` folder containing the executable from step 3.1.
+
+4. Enable ```Collect data from multiple processes```
+
+5. Select the profiling tools you are interested in using.
+
+    - Commonly selected tools are ```CPU Usage``` and ```GPU Usage```
+
+6. Press the ```Start``` button and play the game using the features you want to profile.
+
+7. Exit the game and analyse the profiled session that was just recorded.
 
 # Pull Requests
 
