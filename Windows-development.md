@@ -80,13 +80,15 @@ It contains the built executable for OpenRA and the Hard Vacuum mod inside the `
 
     3.3. The working directory is the absolute path to the ```engine\bin\``` folder containing the executable from step 3.1.
 
-4. Enable ```Collect data from multiple processes```
+4. Select the profiling tools you are interested in using.
 
-5. Select the profiling tools you are interested in using.
+    - Commonly selected tools are ```CPU Usage```, ```GPU Usage```, ```Instrumentation```, and ```.NET Object Allocation Tracking```
 
-    - Commonly selected tools are ```CPU Usage``` and ```GPU Usage```
+    4.1. For CPU profiling tools: Enable ```Collect data from multiple processes```
 
-6. Select the ```Release``` configuration as the active build configuration.
+5. Select the ```Release``` configuration as the active build configuration.
+
+6. Build the project to ensure the latest code is being profiled.
 
 7. Press the ```Start``` button and play the game using the features you want to profile.
 
