@@ -1,10 +1,11 @@
-# Requirements
+# Development
+## Requirements
 
 - [Git](https://gitforwindows.org/)
 - [Visual Studio 2022 Community](https://visualstudio.microsoft.com/vs/community/)
 - [Powershell](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows?view=powershell-7.5) (Already installed in windows 10+)
 
-# Project Setup
+## Project Setup
 
 1. Open powershell
 
@@ -23,7 +24,7 @@
 This will create an ```engine``` folder inside the cloned repository folder.
 It contains the built executable for OpenRA and the Hard Vacuum mod inside the ```engine\bin\``` folder.
 
-# Debugging Setup
+## Debugging Setup
 
 1. Open Visual Studio 2022 Community
 
@@ -52,7 +53,7 @@ It contains the built executable for OpenRA and the Hard Vacuum mod inside the `
         ☑ Apply Hot Reload on File Save
         Logging verbosity: Minimal (Select your preferred option)
 
-# Debugging
+## Debugging
 
 1. Select the ```Debug``` configuration as the active build configuration.
 
@@ -64,7 +65,7 @@ It contains the built executable for OpenRA and the Hard Vacuum mod inside the `
 
     Warning: Sometimes you might need to restart a game session, as the game's cache can interfere with Hot Reload functionality.
 
-# Profiling
+## Profiling
 
 1. Open the ```Performance Profiler``` (Alt + F2) under the ```Debug``` menu.
 
@@ -94,6 +95,6 @@ It contains the built executable for OpenRA and the Hard Vacuum mod inside the `
 
 8. Exit the game and analyse the profiled session that was just recorded.
 
-# Pull Requests
+## Pull Requests
 
 Make sure that you do not commit changes to the solution (```.sln```), projects (```.csproj```), or launch settings (```launchSettings.json```) files.
