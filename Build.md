@@ -14,11 +14,9 @@ Run the game with `launch-game.cmd`.
 Linux
 =====
 
-.NET 6 or Mono (version 6.4 or later) is required to compile OpenHV. We recommend using .NET 6 when possible, as Mono is incompletely packaged by most Linux distributions (e.g. missing the `msbuild` toolchain), and has been deprecated as a standalone project.
+.NET 6 is required to compile OpenHV. The [.NET 6 download page](https://dotnet.microsoft.com/download/dotnet/6.0) provides repositories for various package managers and binary releases for several architectures.
 
-The [.NET 6 download page](https://dotnet.microsoft.com/download/dotnet/6.0) provides repositories for various package managers and binary releases for several architectures. If you prefer to use Mono, we suggest adding the [upstream repository](https://www.mono-project.com/download/stable/#download-lin) for your distro to obtain the latest version and the `msbuild` toolchain.
-
-To compile OpenHV, run `make` from the command line (or `make RUNTIME=mono` if using Mono). After this, one can run the game with `./launch-game.sh`.
+To compile OpenHV, run `make` from the command line. After this, one can run the game with `./launch-game.sh`.
 
 The default behavior on the x86_64 architecture is to download several pre-compiled native libraries using the Nuget packaging manager. If you prefer to use system libraries, compile instead using `make TARGETPLATFORM=unix-generic`.
 
@@ -75,6 +73,6 @@ Type `sudo make install` for system-wide installation. Run `sudo make install-li
 macOS
 =====
 
-[.NET 6](https://dotnet.microsoft.com/download/dotnet/6.0) or [Mono](https://www.mono-project.com/download/stable/#download-mac) (version 6.4 or later) is required to compile OpenHV. We recommend using .NET 6 unless you are running a very old version of macOS (10.9 through 10.12).
+[.NET 6](https://dotnet.microsoft.com/download/dotnet/6.0) is required to compile OpenHV.
 
-To compile OpenHV, run `make` from the command line (or `make RUNTIME=mono` if using Mono). Run with `./launch-game.sh`.
+To compile OpenHV, run `make` from the command line. Run with `./launch-game.sh`.
