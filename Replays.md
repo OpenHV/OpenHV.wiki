@@ -3,9 +3,9 @@ Games are recorded onto the local computers. They can be replayed using the game
 ## Location
 Replays are stored in the user directory. The default location is as follows. They are sorted in sub-folders per release version.
 
-* Windows:      `%AppData%\OpenRA\Replays\hv\`
-* macOS:        `/Users/<username>/Library/Application Support/OpenRA/Replays/hv/`
-* GNU/Linux:    `~/.config/openra/Replays/hv/`
+* Windows: `%AppData%\OpenRA\Replays\hv\`
+* macOS:   `/Users/<username>/Library/Application Support/OpenRA/Replays/hv/`
+* Linux:   `~/.config/openra/Replays/hv/`
 
 One can choose to move it to an arbitrary location by passing an `Engine.SupportDir` argument when starting the game.
 
