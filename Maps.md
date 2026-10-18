@@ -20,9 +20,9 @@ http://resource.openra.net/ is the central repository to upload and showcase cus
 ## Location
 Custom maps are stored in the user directories with sub-directories per mod. The default location is as follows, but one can choose to move it to an arbitrary location by passing an `Engine.SupportDir` argument when starting the game.
 
-* Windows:      `%AppData%\OpenRA\maps\hv\`
-* macOS:        `/Users/<username>/Library/Application Support/OpenRA/maps/hv/`
-* GNU/Linux:    `~/.config/openra/maps/hv/`
+* Windows: `%AppData%\OpenRA\maps\hv\`
+* macOS:   `/Users/<username>/Library/Application Support/OpenRA/maps/hv/`
+* Linux:   `~/.config/openra/maps/hv/`
 
 An unzipped folder containing the necessary files will also work, which is useful when the terrain editing is done and the text files are tweaked manually. It also makes changes visible in the revision control system so that is the preferred format for the official maps. It is also suggested to avoid spaces in the map filename.
 
