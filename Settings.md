@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20250725 of OpenHV using the OpenRA engine.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version 20261108 of OpenHV using the OpenRA engine.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=hv`.
 
@@ -10,11 +10,30 @@ All settings can be changed by starting the game via a command-line parameter li
 
 If you create the folder `Support` relative to the OpenHV main directory, everything including settings gets stored there to aid portable installations.
 
+## AutoSave
+### AutoSaveInterval
+Sets the Auto-save frequency, in seconds
+
+**Default Value:** OpenRA.Mods.Common.Traits.AutoSaveSettings
+
+```miniyaml
+AutoSave: 
+	AutoSaveInterval: 0
+```
+### AutoSaveMaxFileCount
+Sets the AutoSave number of max files to bes saved on the file-system
+
+**Default Value:** OpenRA.Mods.Common.Traits.AutoSaveSettings
+
+```miniyaml
+AutoSave: 
+	AutoSaveMaxFileCount: 10
+```
 ## Debug
 ### PerfText
 Display average FPS and tick/render times
 
-**Default Value:** False
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -23,7 +42,7 @@ Debug:
 ### PerfGraph
 Display a graph with various profiling traces
 
-**Default Value:** False
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -32,7 +51,7 @@ Debug:
 ### Samples
 Number of samples to average over when calculating tick and render times.
 
-**Default Value:** 25
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -41,7 +60,7 @@ Debug:
 ### CheckVersion
 Check whether a newer version is available online.
 
-**Default Value:** True
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -50,7 +69,7 @@ Debug:
 ### SendSystemInformation
 Allow the collection of anonymous data such as Operating System, .NET runtime, OpenGL version and language settings.
 
-**Default Value:** True
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -59,7 +78,7 @@ Debug:
 ### SystemInformationVersionPrompt
 Version of sysinfo that the player last opted in or out of.
 
-**Default Value:** 0
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -68,16 +87,16 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 72deb454-145d-4964-b085-a1375c855e6f
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
-	UUID: 72deb454-145d-4964-b085-a1375c855e6f
+	UUID: f30528e0-9464-4241-8220-2276ec81bc3e
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
 
-**Default Value:** False
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -86,7 +105,7 @@ Debug:
 ### BotDebug
 Display bot debug messages in the game chat.
 
-**Default Value:** False
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -95,7 +114,7 @@ Debug:
 ### LuaDebug
 Display Lua debug messages in the game chat.
 
-**Default Value:** False
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -104,7 +123,7 @@ Debug:
 ### EnableDebugCommandsInReplays
 Enable the chat field during replays to allow use of console commands.
 
-**Default Value:** False
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -113,7 +132,7 @@ Debug:
 ### EnableSimulationPerfLogging
 Enable perf.log output for traits, activities and effects.
 
-**Default Value:** False
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -122,7 +141,7 @@ Debug:
 ### LongTickThresholdMs
 Amount of time required for triggering perf.log output.
 
-**Default Value:** 1
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -131,7 +150,7 @@ Debug:
 ### SyncCheckUnsyncedCode
 Throw an exception if the world sync hash changes while evaluating user input.
 
-**Default Value:** False
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -140,7 +159,7 @@ Debug:
 ### SyncCheckBotModuleCode
 Throw an exception if the world sync hash changes while evaluating BotModules.
 
-**Default Value:** False
+**Default Value:** OpenRA.DebugSettings
 
 ```miniyaml
 Debug: 
@@ -150,7 +169,7 @@ Debug:
 ### AuthProfile
 Filename of the authentication profile to use.
 
-**Default Value:** player.oraid
+**Default Value:** OpenRA.GameSettings
 
 ```miniyaml
 Game: 
@@ -159,7 +178,7 @@ Game:
 ### IntroductionPromptVersion
 Version of introduction prompt that the player last viewed.
 
-**Default Value:** 0
+**Default Value:** OpenRA.GameSettings
 
 ```miniyaml
 Game: 
@@ -168,7 +187,7 @@ Game:
 ### EnableDiscordService
 Allow mods to enable the Discord service that can interact with a local Discord client.
 
-**Default Value:** True
+**Default Value:** OpenRA.GameSettings
 
 ```miniyaml
 Game: 
@@ -178,7 +197,7 @@ Game:
 ### Mode
 This can be set to Windowed, Fullscreen or PseudoFullscreen.
 
-**Default Value:** PseudoFullscreen
+**Default Value:** OpenRA.GraphicSettings
 
 ```miniyaml
 Graphics: 
@@ -187,7 +206,7 @@ Graphics:
 ### VSync
 Enable VSync.
 
-**Default Value:** True
+**Default Value:** OpenRA.GraphicSettings
 
 ```miniyaml
 Graphics: 
@@ -196,7 +215,7 @@ Graphics:
 ### FullscreenSize
 Screen resolution in fullscreen mode.
 
-**Default Value:** 0,0
+**Default Value:** OpenRA.GraphicSettings
 
 ```miniyaml
 Graphics: 
@@ -205,7 +224,7 @@ Graphics:
 ### WindowedSize
 Screen resolution in windowed mode.
 
-**Default Value:** 1024,768
+**Default Value:** OpenRA.GraphicSettings
 
 ```miniyaml
 Graphics: 
@@ -214,7 +233,7 @@ Graphics:
 ### CapFramerate
 Add a frame rate limiter.
 
-**Default Value:** False
+**Default Value:** OpenRA.GraphicSettings
 
 ```miniyaml
 Graphics: 
@@ -223,7 +242,7 @@ Graphics:
 ### MaxFramerate
 At which frames per second to cap the framerate.
 
-**Default Value:** 60
+**Default Value:** OpenRA.GraphicSettings
 
 ```miniyaml
 Graphics: 
@@ -232,7 +251,7 @@ Graphics:
 ### CapFramerateToGameFps
 Set a frame rate limit of 1 render frame per game simulation frame (overrides CapFramerate/MaxFramerate).
 
-**Default Value:** False
+**Default Value:** OpenRA.GraphicSettings
 
 ```miniyaml
 Graphics: 
@@ -241,7 +260,7 @@ Graphics:
 ### DisableGLDebugMessageCallback
 Disable the OpenGL debug message callback feature.
 
-**Default Value:** False
+**Default Value:** OpenRA.GraphicSettings
 
 ```miniyaml
 Graphics: 
@@ -250,7 +269,7 @@ Graphics:
 ### DisableHardwareCursors
 Disable operating-system provided cursor rendering.
 
-**Default Value:** False
+**Default Value:** OpenRA.GraphicSettings
 
 ```miniyaml
 Graphics: 
@@ -259,7 +278,7 @@ Graphics:
 ### VideoDisplay
 Display index to use in a multi-monitor fullscreen setup.
 
-**Default Value:** 0
+**Default Value:** OpenRA.GraphicSettings
 
 ```miniyaml
 Graphics: 
@@ -276,15 +295,266 @@ Legacy: OpenGL 2.1 with framebuffer_object extension (requires DisableLegacyGL: 
 
 Automatic: Use the first supported profile.
 
-**Default Value:** Automatic
+**Default Value:** OpenRA.GraphicSettings
 
 ```miniyaml
 Graphics: 
 	GLProfile: Automatic
 ```
+## Localisation
+### Locale
+ISO 639-1 identifier to change language in-game.
+
+**Default Value:** OpenRA.Mods.HV.LocalisationSettings
+
+```miniyaml
+Localisation: 
+	Locale: en
+```
+## Player
+### Name
+Sets the player nickname.
+
+**Default Value:** OpenRA.PlayerSettings
+
+```miniyaml
+Player: 
+	Name: Commander
+```
+## Server
+### Name
+Sets the server name.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	Name: 
+```
+### ListenPort
+Sets the internal port.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	ListenPort: 1234
+```
+### AdvertiseOnline
+Reports the game to the master server list.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	AdvertiseOnline: True
+```
+### AdvertiseOnLocalNetwork
+Reports the game on the local area network.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	AdvertiseOnLocalNetwork: True
+```
+### Password
+Locks the game with a password.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	Password: 
+```
+### DiscoverNatDevices
+Allow users to search UPnP/NAT-PMP enabled devices for automatic port forwarding.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	DiscoverNatDevices: False
+```
+### NatPortMappingLifetime
+Time in seconds for UPnP/NAT-PMP mappings to last.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	NatPortMappingLifetime: 36000
+```
+### Map
+Starts the game with a default map. Input as hash that can be obtained by the utility.
+
+### Ban
+Takes a comma separated list of IP addresses that are not allowed to join.
+
+### RequireAuthentication
+For dedicated servers only, allow anonymous clients to join.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	RequireAuthentication: False
+```
+### ProfileIDWhitelist
+For dedicated servers only, if non-empty, only allow authenticated players with these profile IDs to join.
+
+### ProfileIDBlacklist
+For dedicated servers only, if non-empty, always reject players with these user IDs from joining.
+
+### EnableSingleplayer
+For dedicated servers only, controls whether a game can be started with just one human player in the lobby.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	EnableSingleplayer: False
+```
+### EnableMapGeneration
+Controls whether generated maps can be used.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	EnableMapGeneration: True
+```
+### QueryMapRepository
+Query map information from the Resource Center if they are not available locally.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	QueryMapRepository: True
+```
+### EnableSyncReports
+Enable client-side report generation to help debug desync errors.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	EnableSyncReports: False
+```
+### TimestampFormat
+Sets the timestamp format. Defaults to the ISO 8601 standard.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	TimestampFormat: yyyy-MM-ddTHH:mm:ss
+```
+### ShareAnonymizedIPs
+Allow clients to see anonymised IPs for other clients.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	ShareAnonymizedIPs: True
+```
+### EnableGeoIP
+Allow clients to see the country of other clients.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	EnableGeoIP: True
+```
+### RecordReplays
+For dedicated servers only, save replays for all games played.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	RecordReplays: False
+```
+### EnableLintChecks
+For dedicated servers only, treat maps that fail the lint checks as invalid.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	EnableLintChecks: True
+```
+### MapPool
+For dedicated servers only, a comma separated list of map uids that are allowed to be used.
+
+### FloodLimitJoinCooldown
+Delay in milliseconds before newly joined players can send chat messages.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	FloodLimitJoinCooldown: 5000
+```
+### FloodLimitInterval
+Amount of milliseconds player chat messages are tracked for.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	FloodLimitInterval: 5000
+```
+### FloodLimitMessageCount
+Amount of chat messages per FloodLimitInterval a players can send before flood is detected.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	FloodLimitMessageCount: 5
+```
+### FloodLimitCooldown
+Delay in milliseconds before players can send chat messages after flood was detected.
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	FloodLimitCooldown: 15000
+```
+### EnableVoteKick
+Can players vote to kick other players?
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	EnableVoteKick: True
+```
+### VoteKickTimer
+After how much time in milliseconds should the vote kick fail after idling?
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	VoteKickTimer: 30000
+```
+### VoteKickerCooldown
+If a vote kick was unsuccessful for how long should the player who started the vote not be able to start new votes?
+
+**Default Value:** OpenRA.ServerSettings
+
+```miniyaml
+Server: 
+	VoteKickerCooldown: 120000
+```
 ## Launch
 These are runtime parameters which can't be defined in `settings.yaml`.
-
 ### Connect
 Connect to the following server given as IP:PORT on startup.
 
@@ -300,227 +570,3 @@ Dump performance data into cpu.csv and render.csv in the logs folder with the gi
 ### Map
 Automatically start playing the given map.
 
-## Player
-### Name
-Sets the player nickname.
-
-**Default Value:** Commander
-
-```miniyaml
-Player: 
-	Name: Commander
-```
-## Server
-### Name
-Sets the server name.
-
-**Default Value:** 
-
-```miniyaml
-Server: 
-	Name: 
-```
-### ListenPort
-Sets the internal port.
-
-**Default Value:** 1234
-
-```miniyaml
-Server: 
-	ListenPort: 1234
-```
-### AdvertiseOnline
-Reports the game to the master server list.
-
-**Default Value:** True
-
-```miniyaml
-Server: 
-	AdvertiseOnline: True
-```
-### Password
-Locks the game with a password.
-
-**Default Value:** 
-
-```miniyaml
-Server: 
-	Password: 
-```
-### DiscoverNatDevices
-Allow users to search UPnP/NAT-PMP enabled devices for automatic port forwarding.
-
-**Default Value:** False
-
-```miniyaml
-Server: 
-	DiscoverNatDevices: False
-```
-### NatPortMappingLifetime
-Time in seconds for UPnP/NAT-PMP mappings to last.
-
-**Default Value:** 36000
-
-```miniyaml
-Server: 
-	NatPortMappingLifetime: 36000
-```
-### Map
-Starts the game with a default map. Input as hash that can be obtained by the utility.
-
-### Ban
-Takes a comma separated list of IP addresses that are not allowed to join.
-
-### RequireAuthentication
-For dedicated servers only, allow anonymous clients to join.
-
-**Default Value:** False
-
-```miniyaml
-Server: 
-	RequireAuthentication: False
-```
-### ProfileIDWhitelist
-For dedicated servers only, if non-empty, only allow authenticated players with these profile IDs to join.
-
-### ProfileIDBlacklist
-For dedicated servers only, if non-empty, always reject players with these user IDs from joining.
-
-### EnableSingleplayer
-For dedicated servers only, controls whether a game can be started with just one human player in the lobby.
-
-**Default Value:** False
-
-```miniyaml
-Server: 
-	EnableSingleplayer: False
-```
-### QueryMapRepository
-Query map information from the Resource Center if they are not available locally.
-
-**Default Value:** True
-
-```miniyaml
-Server: 
-	QueryMapRepository: True
-```
-### EnableSyncReports
-Enable client-side report generation to help debug desync errors.
-
-**Default Value:** False
-
-```miniyaml
-Server: 
-	EnableSyncReports: False
-```
-### TimestampFormat
-Sets the timestamp format. Defaults to the ISO 8601 standard.
-
-**Default Value:** yyyy-MM-ddTHH:mm:ss
-
-```miniyaml
-Server: 
-	TimestampFormat: yyyy-MM-ddTHH:mm:ss
-```
-### ShareAnonymizedIPs
-Allow clients to see anonymised IPs for other clients.
-
-**Default Value:** True
-
-```miniyaml
-Server: 
-	ShareAnonymizedIPs: True
-```
-### EnableGeoIP
-Allow clients to see the country of other clients.
-
-**Default Value:** True
-
-```miniyaml
-Server: 
-	EnableGeoIP: True
-```
-### RecordReplays
-For dedicated servers only, save replays for all games played.
-
-**Default Value:** False
-
-```miniyaml
-Server: 
-	RecordReplays: False
-```
-### EnableLintChecks
-For dedicated servers only, treat maps that fail the lint checks as invalid.
-
-**Default Value:** True
-
-```miniyaml
-Server: 
-	EnableLintChecks: True
-```
-### MapPool
-For dedicated servers only, a comma separated list of map uids that are allowed to be used.
-
-### FloodLimitJoinCooldown
-Delay in milliseconds before newly joined players can send chat messages.
-
-**Default Value:** 5000
-
-```miniyaml
-Server: 
-	FloodLimitJoinCooldown: 5000
-```
-### FloodLimitInterval
-Amount of milliseconds player chat messages are tracked for.
-
-**Default Value:** 5000
-
-```miniyaml
-Server: 
-	FloodLimitInterval: 5000
-```
-### FloodLimitMessageCount
-Amount of chat messages per FloodLimitInterval a players can send before flood is detected.
-
-**Default Value:** 5
-
-```miniyaml
-Server: 
-	FloodLimitMessageCount: 5
-```
-### FloodLimitCooldown
-Delay in milliseconds before players can send chat messages after flood was detected.
-
-**Default Value:** 15000
-
-```miniyaml
-Server: 
-	FloodLimitCooldown: 15000
-```
-### EnableVoteKick
-Can players vote to kick other players?
-
-**Default Value:** True
-
-```miniyaml
-Server: 
-	EnableVoteKick: True
-```
-### VoteKickTimer
-After how much time in miliseconds should the vote kick fail after idling?
-
-**Default Value:** 30000
-
-```miniyaml
-Server: 
-	VoteKickTimer: 30000
-```
-### VoteKickerCooldown
-If a vote kick was unsuccessful for how long should the player who started the vote not be able to start new votes?
-
-**Default Value:** 120000
-
-```miniyaml
-Server: 
-	VoteKickerCooldown: 120000
-```
